@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mariel Estigoy | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="tailwind.css">
+</head>
+
+<body class="text-gray-800" onload="Animations()">
+
+  <!-- NAVBAR -->
+  <nav class="flex justify-between items-center px-8 py-4 bg-white shadow-soft rounded-b-lg decoration-floral">
+    <h1 class="text-xl font-bold text-purple-600">Mariel Estigoy</h1>
+    <ul class="flex gap-6 text-sm">
+      <li><a href="#home" class="hover:text-purple-600 nav-link">Home</a></li>
+      <li><a href="#skills" class="hover:text-purple-600 nav-link">Skills</a></li>
+      <li><a href="#projects" class="hover:text-purple-600 nav-link">Projects</a></li>
+      <li><a href="#reflection" class="hover:text-purple-600 nav-link">Reflection</a></li>
+    </ul>
+  </nav>
+
+  <!-- HOMe -->
+  <section id="home" class="px-8 py-16 flex flex-col md:flex-row items-center gap-10 bg-soft-gradient-lilac rounded-soft shadow-soft p-8 decoration-heart dots-animated" data-animate-on-scroll>
+    <div class="md:w-1/2">
+      <h2 class="text-4xl font-bold text-feminine-pink mb-4 animate-fadeInUp italic font-serif">
+        Hi, I’m Mariel
+      </h2>
+      <div class="border-accent pl-4">
+        <p class="mb-4">
+          I’m a college student currently in my third year, learning how to build
+          simple and meaningful digital projects. I enjoy exploring technology at my
+          own pace while balancing my studies and personal interests.
+        </p>
+      </div>
+
+      <p class="mb-4">
+        <span class="font-semibold">Biggest Achievement:</span>
+        Surviving all my subjects and reaching my third year in college.
+      </p>
+
+      <p>
+        <span class="font-semibold">Area of Interest:</span>
+        I enjoy playing mobile games and am curious about how applications and
+        systems are built.
+      </p>
+    </div>
+
+    <div class="md:w-1/2 flex justify-center">
+      <img src="public/profile.jpeg"
+           alt="Mariel Estigoy"
+           class="w-64 h-64 rounded-full object-cover border-4 border-purple-400 shadow-lg pulse hover-grow" data-animate-on-scroll>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="px-8 py-16 bg-soft-gradient-peach" data-animate-on-scroll>
+    <div class="text-center mb-8">
+      <h2 class="text-3xl font-bold text-feminine-purple inline-block animate-fadeInUp italic font-serif relative">
+        <span class="relative z-10">Skills</span>
+        <div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-16 h-0.5 bg-feminine-purple"></div>
+      </h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+      <div class="p-6 rounded-soft shadow-soft bg-white hover-lift hover-glow" data-animate-on-scroll>
+        <h3 class="font-bold text-lg mb-2 text-feminine-pink italic font-serif border-b border-feminine-pink border-opacity-30 pb-1">Programming Languages</h3>
+        <ul class="list-disc list-inside">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>Java</li>
+        </ul>
+      </div>
+
+      <div class="p-6 rounded-soft shadow-soft bg-white hover-lift hover-glow" data-animate-on-scroll>
+        <h3 class="font-bold text-lg mb-2 text-feminine-pink italic font-serif border-b border-feminine-pink border-opacity-30 pb-1">Tools & Platforms</h3>
+        <ul class="list-disc list-inside">
+          <li>Figma</li>
+          <li>Visual Studio Code</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="px-8 py-16 bg-soft-gradient-petal dot-animation" data-animate-on-scroll>
+    <div class="text-center mb-8">
+      <h2 class="text-3xl font-bold text-feminine-pink inline-block animate-fadeInUp italic font-serif relative">
+        <span class="relative z-10">Projects</span>
+        <div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-16 h-0.5 bg-feminine-pink"></div>
+      </h2>
+    </div>
+
+    <div class="max-w-md mx-auto bg-white p-6 rounded-soft shadow-soft hover-lift" data-animate-on-scroll>
+      <div class="flex justify-center mb-4">
+        <img src="public/soma.png" alt="SomaSphere Application" class="rounded-lg max-h-32 object-contain hover-grow" data-animate-on-scroll>
+      </div>
+      <h3 class="text-lg font-bold mb-2 text-feminine-pink italic decoration-underline underline decoration-feminine-pink">SomaSphere</h3>
+      <p class="mb-4">
+        SomaSphere is a group project application designed to help people who are
+        seeking assistance for mental health concerns. The app aims to provide
+        support and guidance in a simple and accessible way.
+      </p>
+
+      <p class="mb-2">
+        <span class="font-semibold">Role:</span>
+        Group member involved in design and development tasks.
+      </p>
+
+      <p>
+        <span class="font-semibold">Technologies Used:</span>
+        HTML, CSS, Java
+      </p>
+    </div>
+  </section>
+
+  <!-- REFLECTION -->
+  <section id="reflection" class="px-8 py-16 bg-soft-gradient-salmon" data-animate-on-scroll>
+    <div class="text-center mb-8">
+      <h2 class="text-3xl font-bold text-feminine-purple inline-block animate-fadeInUp italic font-serif relative">
+        <span class="relative z-10">Reflection</span>
+        <div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-16 h-0.5 bg-feminine-purple"></div>
+      </h2>
+    </div>
+
+    <div class="max-w-4xl mx-auto space-y-6">
+
+      <div class="p-4 rounded-soft bg-white shadow-soft hover-lift" data-animate-on-scroll>
+        <h4 class="font-semibold text-feminine-pink">What technologies did you use and why?</h4>
+        <p>
+          I used HTML, CSS, and Java because these are the technologies I am most
+          familiar with and are suitable for building simple applications.
+        </p>
+      </div>
+
+      <div class="p-4 rounded-soft bg-white shadow-soft hover-lift" data-animate-on-scroll>
+        <h4 class="font-semibold text-feminine-pink">Which parts were easiest?</h4>
+        <p>
+          Creating the basic layout and content structure was the easiest part
+          because it followed what we learned in class.
+        </p>
+      </div>
+
+      <div class="p-4 rounded-soft bg-white shadow-soft hover-lift" data-animate-on-scroll>
+        <h4 class="font-semibold text-feminine-pink">Which parts were most challenging?</h4>
+        <p>
+          The most challenging part was designing the layout and styling, especially choosing colors, fonts, and making the portfolio look clean and professional.
+        </p>
+      </div>
+
+      <div class="p-4 rounded-soft bg-white shadow-soft hover-lift" data-animate-on-scroll>
+        <h4 class="font-semibold text-feminine-pink">What technologies are you interested in learning?</h4>
+        <p>
+          I am most interested in learning advanced web development technologies, such as JavaScript frameworks, AI integration, and database systems, to make applications more interactive and functional.
+        </p>
+      </div>
+
+      <div class="p-4 rounded-soft bg-white shadow-soft hover-lift" data-animate-on-scroll>
+        <h4 class="font-semibold text-feminine-pink">What kind of applications do you want to build?</h4>
+        <p>
+          In the future, I want to build useful web and mobile applications, especially those related to AI systems, healthcare, safety, and monitoring applications, that can help people and solve real-world problems.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="text-center py-6 text-sm text-feminine-pink font-medium">
+    © 2026 Mariel Estigoy. All rights reserved.
+  </footer>
+
+  <script>
+    function Animations() {
+    
+      const animatedElements = document.querySelectorAll('.animate-on-load');
+      animatedElements.forEach((element, index) => {
+        setTimeout(() => {
+          element.style.animation = `fadeInUp 0.6s ease forwards`;
+        }, index * 100);
+      });
+      
+      // Trigger staggered animations
+      const staggeredElements = document.querySelectorAll('[data-animate]');
+      staggeredElements.forEach((element, index) => {
+        setTimeout(() => {
+          element.classList.add('animate-fadeInUp');
+        }, index * 150);
+      });
+    }
+    
+    document.addEventListener('DOMContentLoaded', function() {
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      };
+      
+      const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('animate-fadeInUp');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+      
+
+      document.querySelectorAll('[data-animate-on-scroll]').forEach(el => {
+        observer.observe(el);
+      });
+    });
+  </script>
+</body>
+</html>

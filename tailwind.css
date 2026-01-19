@@ -1,0 +1,245 @@
+
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+    
+  
+    html {
+      scroll-behavior: smooth;
+    }
+
+    .bg-feminine-gradient {
+      background: linear-gradient(135deg, #fce4ec 0%, #f3e5f5 50%, #e8eaf6 100%);
+    }
+    
+    .text-feminine-pink { color: #e91e63; }
+    .text-feminine-purple { color: #9c27b0; }
+    .bg-feminine-pink-light { background-color: #fce4ec; }
+    .bg-feminine-purple-light { background-color: #f3e5f5; }
+    .border-feminine { border-color: #e91e63; }
+    
+    
+    
+
+    .shadow-soft {
+      box-shadow: 0 4px 6px rgba(233, 30, 99, 0.1), 0 1px 3px rgba(156, 39, 176, 0.08);
+    }
+    
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+
+    .hover-grow {
+      transition: all 0.3s ease;
+    }
+    
+    .hover-grow:hover {
+      transform: scale(1.05);
+    }
+    
+    .hover-lift {
+      transition: all 0.3s ease;
+    }
+    
+    .hover-lift:hover {
+      transform: translateY(-5px);
+    }
+    
+ 
+    .hover-glow:hover {
+      box-shadow: 0 10px 25px rgba(233, 30, 99, 0.3);
+    }
+    
+  
+    .nav-link {
+      position: relative;
+      padding-bottom: 2px;
+    }
+    
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: 0;
+      left: 0;
+      background-color: #e91e63;
+      transition: width 0.3s ease;
+    }
+    
+    .nav-link:hover::after {
+      width: 100%;
+    }
+    
+
+    .pulse {
+      animation: pulse 2s infinite;
+    }
+    
+    @keyframes pulse {
+      0% {
+        box-shadow: 0 0 0 0 rgba(233, 30, 99, 0.7);
+      }
+      70% {
+        box-shadow: 0 0 0 10px rgba(233, 30, 99, 0);
+      }
+      100% {
+        box-shadow: 0 0 0 0 rgba(233, 30, 99, 0);
+      }
+    }
+    
+  
+    .animate-delay-1 {
+      animation-delay: 0.1s;
+    }
+    
+    .animate-delay-2 {
+      animation-delay: 0.2s;
+    }
+    
+    .animate-delay-3 {
+      animation-delay: 0.3s;
+    }
+    
+    .animate-delay-4 {
+      animation-delay: 0.4s;
+    }
+    
+    .animate-fadeInUp {
+      animation: fadeInUp 0.6s ease forwards;
+    }
+    
+ 
+    .btn-feminine {
+      background: linear-gradient(to right, #e91e63, #9c27b0);
+      color: white;
+      border-radius: 50px;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-weight: 500;
+      box-shadow: 0 4px 15px rgba(233, 30, 99, 0.2);
+    }
+    
+    .btn-feminine:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(233, 30, 99, 0.3);
+    }
+    
+  
+    .rounded-soft {
+      border-radius: 20px;
+    }
+    
+
+    .border-accent {
+      border-left: 4px solid #e91e63;
+    }
+    
+
+    .dot-animation {
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .dot-animation::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: 
+        radial-gradient(circle, #e91e63 1px, transparent 1px),
+        radial-gradient(circle, #9c27b0 1px, transparent 1px);
+      background-size: 30px 30px;
+      background-position: 0 0, 15px 15px;
+      opacity: 0.1;
+      z-index: 0;
+      pointer-events: none;
+    }
+    
+  
+    .dots-animated {
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .dots-animated::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: 
+        radial-gradient(rgba(233, 30, 99, 0.15) 1px, transparent 1px),
+        radial-gradient(rgba(156, 39, 176, 0.15) 1px, transparent 1px);
+      background-size: 25px 25px;
+      background-position: 0 0, 12px 12px;
+      animation: moveDots 20s linear infinite;
+      z-index: 0;
+      pointer-events: none;
+    }
+    
+    @keyframes moveDots {
+      0% {
+        background-position: 0 0, 12px 12px;
+      }
+      100% {
+        background-position: 0 100vh, 12px calc(100vh + 12px);
+      }
+    }
+
+    .bg-soft-gradient-pink {
+      background: linear-gradient(135deg, rgba(252, 228, 236, 0.7) 0%, rgba(248, 232, 240, 0.7) 50%, rgba(243, 229, 245, 0.7) 100%), linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8));
+      background-blend-mode: overlay;
+    }
+    
+    .bg-soft-gradient-purple {
+      background: linear-gradient(135deg, rgba(243, 229, 245, 0.7) 0%, rgba(237, 231, 246, 0.7) 50%, rgba(229, 239, 252, 0.7) 100%), linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8));
+      background-blend-mode: overlay;
+    }
+    
+    .bg-soft-gradient-mauve {
+      background: linear-gradient(135deg, rgba(248, 232, 240, 0.6) 0%, rgba(243, 229, 245, 0.6) 50%, rgba(237, 231, 246, 0.6) 100%), linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7));
+      background-blend-mode: overlay;
+    }
+    
+    .bg-soft-gradient-lavender {
+      background: linear-gradient(135deg, rgba(230, 230, 250, 0.9) 0%, rgba(220, 220, 255, 0.9) 100%);
+    }
+    
+    .bg-soft-gradient-rose {
+      background: linear-gradient(135deg, rgba(255, 228, 225, 0.9) 0%, rgba(255, 218, 215, 0.9) 100%);
+    }
+    
+    .bg-soft-gradient-salmon {
+      background: linear-gradient(135deg, rgba(255, 215, 218, 0.9) 0%, rgba(255, 190, 195, 0.9) 100%);
+    }
+    
+    .bg-soft-gradient-mint {
+      background: linear-gradient(135deg, rgba(220, 255, 220, 0.9) 0%, rgba(200, 250, 220, 0.9) 100%);
+    }
+    
+    .bg-soft-gradient-peach {
+      background: linear-gradient(135deg, rgba(255, 245, 220, 0.9) 0%, rgba(255, 235, 200, 0.9) 100%);
+    }
+    
+    .bg-soft-gradient-lilac {
+      background: linear-gradient(135deg, rgba(230, 230, 250, 0.9) 0%, rgba(200, 200, 255, 0.9) 100%);
+    }
+    
+    .bg-soft-gradient-petal {
+      background: linear-gradient(135deg, rgba(255, 225, 240, 0.9) 0%, rgba(255, 200, 225, 0.9) 100%);
+    }
